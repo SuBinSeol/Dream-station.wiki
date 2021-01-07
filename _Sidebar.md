@@ -1,6 +1,5 @@
 ### [Home]()
 <details>
-
     <summary> Days </summary>
     <div markdown="1">
       <ul>
