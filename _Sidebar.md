@@ -1,4 +1,4 @@
-### [Home](https://github.com/SuBinSeol/Dream-stationt/wiki)
+### [Home](https://github.com/SuBinSeol/Dream-station/wiki)
 <details>
     <summary> Days </summary>
     <div markdown="1">
