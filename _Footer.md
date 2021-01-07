@@ -1,16 +1,7 @@
-### [Home]()
-<details>
-
-    <summary> Days </summary>
-    <div markdown="1">
-      <ul>
-        <li> <a href="https://github.com/SuBinSeol/bintest/wiki/test1"> Day1 </a> </li>
-    </div>
-</details>
-- 순서 없는 목록 1
+- 오늘 한 일
     - 목록 1.1
         - 목록 1.2
-- 순서 없는 목록 2
+- 오늘의 소감
       
         Tab 두번 하면 코드 블럭을 만들 수 있어요.
 * 순서 없는 목록 3
