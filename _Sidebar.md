@@ -3,7 +3,7 @@
     <summary> Days </summary>
     <div markdown="1">
       <ul>
-        <li> <a href="https://github.com/SuBinSeol/bintest/wiki/test1"> Day1 </a> </li>
+        <li> <a href="https://github.com/SuBinSeol/bintest/wiki/Day1"> Day1 </a> </li>
     </div>
 </details>
 - 순서 없는 목록 1
