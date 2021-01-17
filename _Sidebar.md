@@ -8,4 +8,4 @@
         <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day3"> Day3 </a> </li>
     </div>
 </details>
-<summary> <a href="https://github.com/SuBinSeol/Dream-stationt/wiki/%EC%84%A4%EB%AA%85%EC%84%9C"> 마크다운 언어 문법 </a> </summary>
+<summary> <a href="https://github.com/SuBinSeol/Dream-station/wiki/%EC%84%A4%EB%AA%85%EC%84%9C"> 마크다운 언어 문법 </a> </summary>
