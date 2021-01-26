@@ -7,5 +7,5 @@
 - 오늘의 소감 😎
     - 로그인을 안한 회원들은 이 페이지의 주요 기능들을 못쓰게 막아보았다.<br/>세션을 사용하니 금방 구현이 되었다.<br/>null도 내가 -1이면 로그아웃 되게하여 그런지 아무것도 안들어있는 것도 인식하고 말았다.<br/>비밀번호 찾기를 할때 암호화 할때 썼던 password_hash함수는 복호화를 할 수는 있지만 문자로 바꾸지 못한다는것을 처음 알게 되었다.</br>그래서 네이버나 다른 사이트들이 왜 비밀번호 찾기에서 항상 비밀번호 변경이 뜨는지 알게 되었다.</br>개발자들도 이런 마음이었구나 싶었다.
 - 오늘 한 페이지 👾
-    - ![managerpage5](https://user-images.githubusercontent.com/71512411/105873024-65609780-603e-11eb-9ec8-a9828c83aed1.gif)
-    - ![applicationlist](https://user-images.githubusercontent.com/71512411/105873031-672a5b00-603e-11eb-83af-30f4c915ff6b.png)
+    - ![newpw](https://user-images.githubusercontent.com/71512411/105874205-ad33ee80-603f-11eb-905f-a4761e898fd2.gif)
+    - ![findpw](https://user-images.githubusercontent.com/71512411/105874216-b0c77580-603f-11eb-9007-2ffe7d2f11b8.png)
