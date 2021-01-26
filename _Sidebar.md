@@ -6,6 +6,7 @@
         <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day1"> Day1 </a> </li>
         <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day2"> Day2 </a> </li>
         <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day3"> Day3 </a> </li>
+        <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day4"> Day4 </a> </li>
         <li> <a href="https://github.com/SuBinSeol/Dream-station/wiki/Day5"> Day5 </a> </li>
     </div>
 </details>
