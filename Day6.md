@@ -10,4 +10,4 @@
 - 오늘의 소감 😎
     - mypage.php 표 만들때 css랑 연관되어있는지 자꾸 input박스랑 글자가 줄바꿈이 되서 한참을 헤매다 겨우 했다.<br/>어떻게든 table로 구현한거 같당ㅋㅋㅋ<br/>셀렉트 박스에서 선택한 요소를 바로 글씨로 만들고 싶었는데 실패했다ㅠㅜ<br/>다음에는 꼭 성공할 것이다!!( •̀ ω •́ )✧ 
 - 오늘 한 페이지 👾
-    - ![managerpage2](https://user-images.githubusercontent.com/71512411/105867357-5971d700-6038-11eb-8183-aacc96254c88.png)
+    - ![managerpage3](https://user-images.githubusercontent.com/71512411/105871001-30ebdc00-603c-11eb-8f6e-11b9e28285a8.png)
