@@ -7,4 +7,5 @@
 - 오늘의 소감 😎
     - 처음으로 서버에 파일 올리기에 도전해봤는데 성공했을 때 무지 신기했당(≧∇≦)ﾉ<br/>그걸 디비로 넣어서 하는데 좀 많이 힘들었다ㅜㅠ<br/>원리를 이해하기 위해 블로그의 코드를 처음에는 따라서 해보고 조금씩 이해하며 내가 필요한대로 코드를 변형시켰다!<br/>표로 띄워서 다운까지 되는걸 보니 넘 행복했다ㅠㅜ
 - 오늘 한 페이지 👾
-    - ![managerpage2](https://user-images.githubusercontent.com/71512411/105867357-5971d700-6038-11eb-8183-aacc96254c88.png)
+    - ![managerpage1](https://user-images.githubusercontent.com/71512411/105869071-334d3680-603a-11eb-8521-1fbfbe059067.png)
+    - ![signup](https://user-images.githubusercontent.com/71512411/105869091-36e0bd80-603a-11eb-8e17-1d587dbee6b5.png)
