@@ -7,4 +7,5 @@
 - 오늘의 소감 😎
     - 수정버튼을 누르면 셀렉트 박스는 잘 생성되었는데 안에 목록들이 안나오고 목록이 나오면 이번엔 버튼이 안나오고 엄청 많이 실패했다.<br/>제이쿼리의 hide()과 show() 함수가 없었으면 구현에 시간이 더 들었을꺼같다ㅠㅜ<br/>표로 하나하나 버튼들을 생성하다보니 버튼과 셀렉트박스마다 이름이 필요했다<br/>그 어느 번째의 버튼을 클릭했는지 알아내기 위해 별별짓을 다했다ㅠㅠ</br>그러다가 그냥 순번을 디비에 넣어 디비에서 불러와서 써야겠다고 생각하였다</br>그리고 선택된 값을 디비에 넣기 위해선 js는 php변수에 값을 넣을 수가 없기 때문에 input박스를 만들어 display:none을해서 value에 선택된 값을 넣었다<br/>내가 생각해도 더럽게 못짠거같다.</br>다음에 더 좋은 소스가 생각나면 다시 코드를 짤것이다!😁😁
 - 오늘 한 페이지 👾
-    - ![managerpage3](https://user-images.githubusercontent.com/71512411/105871001-30ebdc00-603c-11eb-8f6e-11b9e28285a8.png)
+    - ![managerpage5](https://user-images.githubusercontent.com/71512411/105873024-65609780-603e-11eb-9ec8-a9828c83aed1.gif)
+    - ![applicationlist](https://user-images.githubusercontent.com/71512411/105873031-672a5b00-603e-11eb-83af-30f4c915ff6b.png)
